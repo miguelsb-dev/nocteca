@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap");
+
+:root,
+[data-theme="nocturna"] {
+  --bg: #0a0a0c;
+  --bg-elevated: #121215;
+  --surface: #18181d;
+  --surface-hover: #222228;
+  --text: #f4f2ee;
+  --text-muted: #8e8f98;
+  --accent: #e85a2a;
+  --accent-soft: #3d6b4f;
+  --score-gold: #c9a227;
+  --score-gold-bright: #f0d78c;
+  --border: rgba(255, 255, 255, 0.07);
+  --shadow: rgba(0, 0, 0, 0.55);
+  --radius: 6px;
+  --font-display: "Exo 2", "Barlow Condensed", sans-serif;
+  --font-sans: "Manrope", "Barlow", system-ui, sans-serif;
+  --font-size-body: 15px;
+  --font-size-small: 12px;
+  --font-size-title: 18px;
+  --font-size-hero: 44px;
+  --line-height: 1.55;
+  --tracking: 0.01em;
+  --glow: rgba(232, 90, 42, 0.1);
+  --shelf-wood: #1a1a1e;
+  /* Estuche más contenido; portada Switch 105/172 */
+  --switch-ratio: 105 / 172;
+  --spine-width: 62px;
+  --cover-width: 200px;
+  --spine-height: calc(var(--cover-width) * 172 / 105);
+  --nav-width: 220px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Notch / barra de estado (APK WebView / iPhone) */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --scroll-size: 10px;
+  --scroll-track: #101014;
+  --scroll-thumb: #2a2a32;
+  --scroll-thumb-hover: color-mix(in srgb, var(--accent) 55%, #3a3a44);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+
+*::-webkit-scrollbar {
+  width: var(--scroll-size);
+  height: var(--scroll-size);
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--scroll-track);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border-radius: 999px;
+  border: 2px solid var(--scroll-track);
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-thumb-hover);
+  border: 2px solid var(--scroll-track);
+  background-clip: padding-box;
+}
+
+*::-webkit-scrollbar-corner {
+  background: var(--scroll-track);
+}
+
+/* Android WebView a menudo no expone safe-area: hueco status + gestos */
+html.is-android-webview {
+  --safe-top: max(env(safe-area-inset-top, 0px), 56px);
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), 36px);
+}
+
+/* Móvil: mínimo generoso (barra de estado ~24–48px; APK no manda inset) */
+@media (max-width: 900px) {
+  :root,
+  [data-theme="nocturna"] {
+    --safe-top: max(env(safe-area-inset-top, 0px), 48px);
+    --safe-bottom: max(env(safe-area-inset-bottom, 0px), 24px);
+  }
+  html.is-android-webview {
+    --safe-top: max(env(safe-area-inset-top, 0px), 56px);
+    --safe-bottom: max(env(safe-area-inset-bottom, 0px), 44px);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height);
+  letter-spacing: var(--tracking);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  padding-left: var(--safe-left);
+  padding-right: var(--safe-right);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 55%, transparent);
+  color: var(--text);
+}

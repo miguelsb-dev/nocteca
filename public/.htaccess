@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteBase /nocteca/
+
+# No reescribir ficheros/dirs reales (assets, snapshot, apk…)
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# SPA: cualquier otra ruta → index.html
+RewriteRule ^ index.html [L]

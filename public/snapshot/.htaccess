@@ -1,0 +1,6 @@
+# Permite que la APK (origen distinto) lea library/profile por fetch
+<IfModule mod_headers.c>
+  Header set Access-Control-Allow-Origin "*"
+  Header set Access-Control-Allow-Methods "GET, HEAD, OPTIONS"
+  Header set Access-Control-Max-Age "86400"
+</IfModule>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Nocteca">
+  <rect width="32" height="32" fill="#0c0c0e"/>
+  <rect x="4" y="25.5" width="24" height="2" rx="0.5" fill="#2a2a30"/>
+  <rect x="6" y="9" width="4.2" height="16.5" rx="0.6" fill="#1a1a1e" stroke="#3a3a42" stroke-width="0.55"/>
+  <rect x="6.7" y="9" width="0.85" height="16.5" fill="#e85a2a"/>
+  <rect x="11.2" y="7" width="4.6" height="18.5" rx="0.6" fill="#141417" stroke="#e85a2a" stroke-width="0.85"/>
+  <rect x="12" y="8.4" width="3" height="1.1" rx="0.25" fill="#e85a2a" opacity="0.9"/>
+  <rect x="16.8" y="10" width="4" height="15.5" rx="0.6" fill="#1c1c21" stroke="#f2f0eb" stroke-opacity="0.2" stroke-width="0.55"/>
+  <rect x="17.5" y="10" width="0.75" height="15.5" fill="#e85a2a" opacity="0.5"/>
+  <rect x="21.8" y="8.5" width="4.4" height="17" rx="0.6" fill="#151518" stroke="#3a3a42" stroke-width="0.55"/>
+  <rect x="22.5" y="8.5" width="0.85" height="17" fill="#f2f0eb" fill-opacity="0.18"/>
+</svg>

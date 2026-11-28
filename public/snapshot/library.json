@@ -1,0 +1,2368 @@
+{
+    "version": 1,
+    "games": [
+        {
+            "id": "arceus",
+            "title": "Pokémon Leyendas Arceus",
+            "platform": "Switch | 2",
+            "tags": [
+                "pokémon",
+                "acción",
+                "open-world"
+            ],
+            "cover": "/demo/covers/arceus.jpg",
+            "screenshots": [
+                "/demo/screenshots/arceus/01.jpg",
+                "/demo/screenshots/arceus/02.jpg",
+                "/demo/screenshots/arceus/03.jpg",
+                "/demo/screenshots/arceus/04.jpg",
+                "/demo/screenshots/arceus/05.jpg",
+                "/demo/screenshots/arceus/06.jpg",
+                "/demo/screenshots/arceus/07.jpg",
+                "/demo/screenshots/arceus/08.jpg",
+                "/demo/screenshots/arceus/09.jpg",
+                "/demo/screenshots/arceus/10.jpg",
+                "/demo/screenshots/arceus/11.jpg",
+                "/demo/screenshots/arceus/12.jpg",
+                "/demo/screenshots/arceus/13.jpg"
+            ],
+            "description": "Le faltó 1/2 años de desarrollo para haber corregido lo que le faltaba.",
+            "score": 89,
+            "playedAt": "2023-08-10",
+            "reviewPath": "review.md",
+            "review": "Uno de mis juegos favoritos de los últimos años e incluso de la saga en general. \n\nEs cierto que aunque no sea perfecto ya sea por pocos combates y su dificultad baja, se echa en falta otros pueblos de la región, el mapa abierto un poco vacío... La experiencia fue muy diferente a los demás juegos, la banda sonora está remakeada de 10/10, los lugares emblemáticos están muy bien conseguidos (templo de Regigigas, Lagos, Jubileo) y un postgame increíble, de los mejores combates de la saga y de los más difíciles. Me gustaron los \"coleccionables\" (Unown, 100 misiones, registros pokédex...) Hice el 100%.",
+            "addedAt": "2023-08-10T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "elden-ring",
+            "title": "Elden Ring + Shadow of the Erdtree",
+            "platform": "PC",
+            "tags": [
+                "souls",
+                "open-world",
+                "fromsoftware"
+            ],
+            "cover": "/demo/covers/elden-ring.jpg",
+            "screenshots": [],
+            "description": "Casi perfecto. ",
+            "score": 98,
+            "playedAt": "2023-08-11",
+            "reviewPath": "review.md",
+            "review": "De los juegos que más he disfrutado. Para mí ningún problema en que fuera inmenso, siempre que no estuviera vacío, y no lo estaba. Punto malo: El reciclaje de enemigos. La dirección artística y la banda sonora es otro nivel por encima de la industria.\n\n### Shadow of the Erdtree\nMe pareció tanto contenido y un mapa con tantos niveles de altura que me abrumó un poco, seguían repitiendo bosses. Aunque de aquí salen muchos bosses míticos como Messmer, Rellana... Y Radahn Consorte (sin nerf) me lo hice al intento 40.",
+            "addedAt": "2023-08-11T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "rift-apart",
+            "title": "Ratchet & Clank: Rift Apart",
+            "platform": "PC",
+            "tags": [
+                "ratchet",
+                "plataforma",
+                "acción"
+            ],
+            "cover": "/demo/covers/rift-apart.jpg",
+            "screenshots": [],
+            "description": "Objetivamente el mejor de la saga. Lo platiné al comprarlo.",
+            "score": 93,
+            "playedAt": "2026-07-30",
+            "reviewPath": "review.md",
+            "review": "### Primera pasada (2023)\nIncreíble; No se puede decir nada malo excepto que no han puesto Nación Aniquilación. Los escenarios, las mecánicas, las armas, sus mundos, las referencias a los primeros juegos...\n\n### Tras comprarlo y platinarlo\nMe lo pasé hace tiempo (pirata) pero ahora lo compré y lo platiné. Me encantó; objetivamente diría que es el mejor. Si contara la nostalgia, el 3 de la PS2. Gráficos muy buenos, la historia decente y el gameplay te hace querer jugar más.",
+            "addedAt": "2023-08-14T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "re4-remake",
+            "title": "Resident Evil 4 Remake",
+            "platform": "PC",
+            "tags": [
+                "resident-evil",
+                "survival",
+                "remake"
+            ],
+            "cover": "/snapshot/media/re4-remake-cover-609586d59217.jpg",
+            "screenshots": [],
+            "description": "Mi primer Resident Evil.",
+            "score": 91,
+            "playedAt": "2023-08-15",
+            "reviewPath": "review.md",
+            "review": "Nunca había jugado a un RE; solo de pasarme el mando en casa de amigos. La verdad es que me gustó mucho.\n\nNoté que está hecho con cariño, muy bien equilibrado en cuanto a todo, no muy largo (punto positivo) pero sin partes aburridas, va al grano.",
+            "addedAt": "2023-08-15T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "bdsp",
+            "title": "Pokémon Diamante Brillante / Perla Reluciente",
+            "platform": "Switch | 2",
+            "tags": [
+                "pokémon",
+                "remake"
+            ],
+            "cover": "/demo/covers/bdsp.jpg",
+            "screenshots": [],
+            "description": "Para esto mejor nada.",
+            "score": 50,
+            "playedAt": "2023-08-16",
+            "reviewPath": "review.md",
+            "review": "El peor remake de Pokémon, encima de la mejor generación. Lo único decente es el combate. Prefiero mil veces jugar al original que a uno que parece una copia mala.\nLa OST está bien , aunque la de Leyendas es mucho mejor (en las mismas canciones).\nPara hacer algo así es mejor que no hubieran hecho nada, o un port de NDS a Switch a unas malas.",
+            "addedAt": "2023-08-16T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "mh-rise",
+            "title": "Monster Hunter Rise + Sunbreak",
+            "platform": "Switch | 2",
+            "tags": [
+                "monster-hunter",
+                "acción",
+                "co-op"
+            ],
+            "cover": "/demo/covers/mh-rise.jpg",
+            "screenshots": [
+                "/demo/screenshots/mh-rise/01.jpg",
+                "/demo/screenshots/mh-rise/02.jpg",
+                "/demo/screenshots/mh-rise/03.jpg",
+                "/demo/screenshots/mh-rise/04.jpg",
+                "/demo/screenshots/mh-rise/05.jpg",
+                "/demo/screenshots/mh-rise/06.jpg",
+                "/demo/screenshots/mh-rise/07.jpg",
+                "/demo/screenshots/mh-rise/08.jpg",
+                "/demo/screenshots/mh-rise/09.jpg",
+                "/demo/screenshots/mh-rise/10.jpg",
+                "/demo/screenshots/mh-rise/11.jpg",
+                "/demo/screenshots/mh-rise/12.jpg",
+                "/demo/screenshots/mh-rise/13.jpg",
+                "/demo/screenshots/mh-rise/14.jpg",
+                "/demo/screenshots/mh-rise/15.jpg",
+                "/demo/screenshots/mh-rise/16.png",
+                "/demo/screenshots/mh-rise/17.png",
+                "/demo/screenshots/mh-rise/18.png",
+                "/demo/screenshots/mh-rise/19.png",
+                "/demo/screenshots/mh-rise/20.png",
+                "/demo/screenshots/mh-rise/21.png",
+                "/demo/screenshots/mh-rise/22.png",
+                "/demo/screenshots/mh-rise/23.png",
+                "/demo/screenshots/mh-rise/24.png",
+                "/demo/screenshots/mh-rise/25.png",
+                "/demo/screenshots/mh-rise/26.png",
+                "/demo/screenshots/mh-rise/27.jpg"
+            ],
+            "description": "La expansión fue mejor que el juego base.",
+            "score": 90,
+            "playedAt": "2023-08-27",
+            "reviewPath": "review.md",
+            "review": "Siendo el último juego para consolas portátiles (en teoría), creo que ha recogido muy bien todo lo anterior. Me da pena porque siempre me ha gustado jugar al MH en portátil, pero bueno: espero que todo sea por un bien mayor. \n\nEl juego base es medio/corto, sin mucha dificultad y con poca variedad. La expansión Sunbreak lo elevó mucho.",
+            "addedAt": "2023-08-27T18:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ffxv",
+            "title": "Final Fantasy XV",
+            "platform": "PC",
+            "tags": [
+                "final-fantasy",
+                "rpg"
+            ],
+            "cover": "/demo/covers/ffxv.jpg",
+            "screenshots": [],
+            "description": "El infravalorado de la comunidad.",
+            "score": 93,
+            "playedAt": "2023-08-27",
+            "reviewPath": "review.md",
+            "review": "Al pasarme FFXV sólo había jugado VII, Crisis Core y otros como Dissidia o Dirge of Cerberus. Vi que mucha gente odia el XV, pero yo creo que es muy bueno, personalmente me ha encantado, uno de mis juegos favoritos en general. De aquí salió mi personaje favorito; Noctis. Y a día de hoy mi nick en muchos lugares.\n\nEl OST, la historia, los gráficos y vivir aventuras con colegas te hacen coger mucho cariño al juego. Jugabilidad mejorable.",
+            "addedAt": "2023-08-27T21:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "blasphemous",
+            "title": "Blasphemous",
+            "platform": "Switch | 2",
+            "tags": [
+                "metroidvania",
+                "pixel-art"
+            ],
+            "cover": "/demo/covers/blasphemous.jpg",
+            "screenshots": [
+                "/demo/screenshots/blasphemous/01.jpg",
+                "/demo/screenshots/blasphemous/02.jpg",
+                "/demo/screenshots/blasphemous/03.jpg",
+                "/demo/screenshots/blasphemous/04.jpg",
+                "/demo/screenshots/blasphemous/05.jpg"
+            ],
+            "description": "Mi primer metroidvania new gen.",
+            "score": 84,
+            "playedAt": "2023-09-10",
+            "reviewPath": "review.md",
+            "review": "Los metroidvania no me llamaban; este es mi primero, sin contar con que de pequeño jugué al Metroid Fusion entre otros, pero no era consciente de tal y tampoco es lo mismo que uno de hoy día con mejoras en la fluidez de movimientos. Y, aunque este estilo me siga sin gustar mucho, me ha encantado el juego.\nLo mejor es el doblaje al castellano, la estética,  las referencias y la música… Artísticamente es una obra de arte.\nLo peor fue en la parte del gameplay, la  movilidad / controles, a veces no respondían bien, algo toscos, no se enganchaba cuando debía hacerlo, etc..",
+            "addedAt": "2023-09-10T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "crisis-core-reunion",
+            "title": "Final Fantasy VII Crisis Core: Reunion",
+            "platform": "Switch | 2",
+            "tags": [
+                "final-fantasy",
+                "action-rpg",
+                "remaster"
+            ],
+            "cover": "/snapshot/media/crisis-core-reunion-cover.jpg",
+            "screenshots": [
+                "/demo/screenshots/crisis-core-reunion/01.jpg",
+                "/demo/screenshots/crisis-core-reunion/02.jpg",
+                "/demo/screenshots/crisis-core-reunion/03.jpg",
+                "/demo/screenshots/crisis-core-reunion/04.jpg",
+                "/demo/screenshots/crisis-core-reunion/05.jpg",
+                "/demo/screenshots/crisis-core-reunion/06.jpg",
+                "/demo/screenshots/crisis-core-reunion/07.jpg",
+                "/demo/screenshots/crisis-core-reunion/08.jpg",
+                "/demo/screenshots/crisis-core-reunion/09.jpg",
+                "/demo/screenshots/crisis-core-reunion/10.jpg",
+                "/demo/screenshots/crisis-core-reunion/11.jpg"
+            ],
+            "description": "Mejor, tocando lo mínimo.",
+            "score": 92,
+            "playedAt": "2023-12-28",
+            "reviewPath": "review.md",
+            "review": "No recordaba mucho de cuando lo jugué de pequeño en la PSP, pero sabía que era un juegazo, y así lo he vuelto a sentir. Es cierto que pudieron hacerle un pulido de gameplay o escenarios y eso pero realmente, como experiencia única y revivir el original de PSP, es más que suficiente. ",
+            "addedAt": "2023-12-28T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "botw",
+            "title": "Zelda: Breath of the Wild",
+            "platform": "Switch | 2",
+            "tags": [
+                "zelda",
+                "open-world",
+                "aventura"
+            ],
+            "cover": "/snapshot/media/botw-cover.png",
+            "screenshots": [
+                "/demo/screenshots/botw/01.jpg",
+                "/demo/screenshots/botw/02.jpg"
+            ],
+            "description": "Es bueno pero no mi favorito",
+            "score": 91,
+            "playedAt": "2024-01-05",
+            "reviewPath": "review.md",
+            "review": "Soy adicto al 100% en los juegos, pero en este no lo hice, aunque sí toqué todo (santuarios, kolog, golems, etc.).\n\nMe ha gustado mucho, pero lo tuve que empezar 3 veces y eso me quemó. Por lo general es increíble que esto esté en Switch.",
+            "addedAt": "2024-01-05T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "blasphemous-2",
+            "title": "Blasphemous II",
+            "platform": "Switch | 2",
+            "tags": [
+                "metroidvania",
+                "pixel-art"
+            ],
+            "cover": "/demo/covers/blasphemous-2.jpg",
+            "screenshots": [
+                "/demo/screenshots/blasphemous-2/01.jpg",
+                "/demo/screenshots/blasphemous-2/02.jpg",
+                "/demo/screenshots/blasphemous-2/03.jpg",
+                "/demo/screenshots/blasphemous-2/04.jpg",
+                "/demo/screenshots/blasphemous-2/05.jpg",
+                "/demo/screenshots/blasphemous-2/06.jpg",
+                "/demo/screenshots/blasphemous-2/07.jpg",
+                "/demo/screenshots/blasphemous-2/08.jpg",
+                "/demo/screenshots/blasphemous-2/09.jpg",
+                "/demo/screenshots/blasphemous-2/10.jpg",
+                "/demo/screenshots/blasphemous-2/11.jpg",
+                "/demo/screenshots/blasphemous-2/12.jpg",
+                "/demo/screenshots/blasphemous-2/13.jpg",
+                "/demo/screenshots/blasphemous-2/14.jpg",
+                "/demo/screenshots/blasphemous-2/15.jpg",
+                "/demo/screenshots/blasphemous-2/16.jpg",
+                "/demo/screenshots/blasphemous-2/17.jpg",
+                "/demo/screenshots/blasphemous-2/18.jpg",
+                "/demo/screenshots/blasphemous-2/19.jpg",
+                "/demo/screenshots/blasphemous-2/20.jpg",
+                "/demo/screenshots/blasphemous-2/21.jpg",
+                "/demo/screenshots/blasphemous-2/22.jpg",
+                "/demo/screenshots/blasphemous-2/23.jpg",
+                "/demo/screenshots/blasphemous-2/24.jpg",
+                "/demo/screenshots/blasphemous-2/25.jpg",
+                "/demo/screenshots/blasphemous-2/26.jpg",
+                "/demo/screenshots/blasphemous-2/27.jpg",
+                "/demo/screenshots/blasphemous-2/28.jpg",
+                "/demo/screenshots/blasphemous-2/29.jpg",
+                "/demo/screenshots/blasphemous-2/30.jpg"
+            ],
+            "description": "Mejora exponencial.",
+            "score": 93,
+            "playedAt": "2024-01-15",
+            "reviewPath": "review.md",
+            "review": "Lo mejor: las mejoras respecto al 1, ahora destacaría la movilidad y la fluidez de los combates. Por lo general, en diseño de niveles, pixel art, OST y demás, es increíble. También me hice el 100%. ",
+            "addedAt": "2024-01-15T18:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-purpura",
+            "title": "Pokémon Púrpura",
+            "platform": "Switch | 2",
+            "tags": [
+                "pokémon",
+                "rpg"
+            ],
+            "cover": "/demo/covers/pokemon-purpura.jpg",
+            "screenshots": [
+                "/demo/screenshots/pokemon-purpura/01.jpg",
+                "/demo/screenshots/pokemon-purpura/02.jpg",
+                "/demo/screenshots/pokemon-purpura/03.jpg",
+                "/demo/screenshots/pokemon-purpura/04.jpg",
+                "/demo/screenshots/pokemon-purpura/05.jpg",
+                "/demo/screenshots/pokemon-purpura/06.jpg",
+                "/demo/screenshots/pokemon-purpura/07.jpg",
+                "/demo/screenshots/pokemon-purpura/08.jpg",
+                "/demo/screenshots/pokemon-purpura/09.jpg",
+                "/demo/screenshots/pokemon-purpura/10.jpg",
+                "/demo/screenshots/pokemon-purpura/11.jpg",
+                "/demo/screenshots/pokemon-purpura/12.jpg",
+                "/demo/screenshots/pokemon-purpura/13.jpg",
+                "/demo/screenshots/pokemon-purpura/14.jpg",
+                "/demo/screenshots/pokemon-purpura/15.jpg",
+                "/demo/screenshots/pokemon-purpura/16.jpg",
+                "/demo/screenshots/pokemon-purpura/17.jpg",
+                "/demo/screenshots/pokemon-purpura/18.jpg",
+                "/demo/screenshots/pokemon-purpura/19.jpg"
+            ],
+            "description": "Decepcionante.",
+            "score": 72,
+            "playedAt": "2024-01-15",
+            "reviewPath": "review.md",
+            "review": "La historia bien, los diseños de los Pokémon también bien por lo general, incluso hay alguno que se ha convertido en uno de mis favoritos y la mecánica del teracristal está ok.\n\nEl rendimiento mal, sin interiores, mucho espacio vacío, zonas de campo totalmente iguales y combates fáciles, los entrenadores random, pereza, lo de los bollos; sin comentarios.",
+            "addedAt": "2024-01-15T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "metroid-prime-remastered",
+            "title": "Metroid Prime Remastered",
+            "platform": "Switch | 2",
+            "tags": [
+                "metroid",
+                "fps",
+                "aventura"
+            ],
+            "cover": "/snapshot/media/metroid-prime-remastered-cover.png",
+            "screenshots": [],
+            "description": "Entiendo que se tenga como el mejor metroid.",
+            "score": 90,
+            "playedAt": "2024-01-15",
+            "reviewPath": "review.md",
+            "review": "Es un pedazo de juego. Para tenerlo todo tienes que romperte la cabeza si vas sin guía. El diseño de niveles, de arte y musical es muy bueno. Todo está hecho a medida con bisturí. \n\nYo me llevo muy mal con tener que ir de un sitio a otro sin teleports (cuando hay que hacerlo muchas veces)  y tardar 30 min entre zonas, y por desgracia en este me pasó eso. Al final, si quería pelear contra el boss final tenías que terminar de recoger todas las \"piezas\" que te han faltado en cualquier parte del mapa, me dio mucha pereza para saber cuáles faltaban y dónde estaban.",
+            "addedAt": "2024-01-15T22:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "dmc5",
+            "title": "Devil May Cry 5",
+            "platform": "PC",
+            "tags": [
+                "devil-may-cry",
+                "acción",
+                "combo"
+            ],
+            "cover": "/demo/covers/dmc5.jpg",
+            "screenshots": [],
+            "description": "Destaca por variedad de personajes y combos.",
+            "score": 89,
+            "playedAt": "2024-01-19",
+            "reviewPath": "review.md",
+            "review": "Me lo empecé varias veces con Nero / V / Dante, pero al final me lo he terminado completando  con el DLC de Vergil.\nAunque al jugarlo con Vergil es usar el god mode. \nLa OST como siempre, en su línea y el gameplay clínico a medida que vas adquiriendo combos. Aunque me apena que se perdiera esa estética vampírica de los anteriores y se haya quedado algo más \"steampunk\"",
+            "addedAt": "2024-01-19T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ff7-remake",
+            "title": "Final Fantasy VII Remake",
+            "platform": "PC",
+            "tags": [
+                "final-fantasy",
+                "rpg",
+                "remake"
+            ],
+            "cover": "/demo/covers/ff7-remake.jpg",
+            "screenshots": [],
+            "description": "Experiencia de diez en su momento. Tras Rebirth, la valoré distinto.",
+            "score": 94,
+            "playedAt": "2024-01-29",
+            "reviewPath": "review.md",
+            "review": "Las alteraciones en la historia respecto al original  son parte de algo canon; así que perfecto. Luego los gráficos, cinemáticas, los detalles de cada parte de cada poblado, etc.\n\nFue una experiencia de diez. Tras Rebirth, bajé su valoración para dejar el techo a ese.",
+            "addedAt": "2024-01-29T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "plza",
+            "title": "Pokémon Leyendas ZA",
+            "platform": "Switch | 2",
+            "tags": [
+                "pokémon",
+                "acción"
+            ],
+            "cover": "/demo/covers/plza.jpg",
+            "screenshots": [
+                "/demo/screenshots/plza/01.jpg",
+                "/demo/screenshots/plza/02.jpg",
+                "/demo/screenshots/plza/03.jpg",
+                "/demo/screenshots/plza/04.jpg",
+                "/demo/screenshots/plza/05.jpg",
+                "/demo/screenshots/plza/06.jpg",
+                "/demo/screenshots/plza/07.jpg",
+                "/demo/screenshots/plza/08.jpg",
+                "/demo/screenshots/plza/09.jpg",
+                "/demo/screenshots/plza/10.jpg",
+                "/demo/screenshots/plza/11.jpg",
+                "/demo/screenshots/plza/12.jpg",
+                "/demo/screenshots/plza/13.jpg",
+                "/demo/screenshots/plza/14.jpg",
+                "/demo/screenshots/plza/15.jpg",
+                "/demo/screenshots/plza/16.jpg",
+                "/demo/screenshots/plza/17.jpg"
+            ],
+            "description": "Tiene cosas muy buenas y otras no tanto.",
+            "score": 82,
+            "playedAt": "2025-10-25",
+            "reviewPath": "review.md",
+            "review": "+70 horas / 100%:\n- Pokédex & Megadex\n- Tareas de Melia\n- Misiones principales y secundarias\n- Tornillos coloridos\n\nPersonajes muy buenos, historia no muy impactante, buen mapeado pero soso y poco variado estéticamente, el combate es algo raro, música bien y \"dungeon\" como la del laboratorio deberían ser más recurrentes en al saga en los últimos tiempos, es de lo mejor del juego.",
+            "addedAt": "2025-10-25T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ffxvi",
+            "title": "Final Fantasy XVI",
+            "platform": "PC",
+            "tags": [
+                "final-fantasy",
+                "action-rpg"
+            ],
+            "cover": "/demo/covers/ffxvi.jpg",
+            "screenshots": [],
+            "description": "Es un juego buenísimo pero no es de mis favoritos.",
+            "score": 91,
+            "playedAt": "2026-01-04",
+            "reviewPath": "review.md",
+            "review": "(Fallo mío haberlo empezado después del Rebirth.) Aún así, las primeras 10 horas no me estaba enganchando, pero poco a poco, sobre mitad del juego, ya le estaba cogiendo cariño.\n\nLa historia muy muy buena y de las más complejas; la música en su línea. Final perfecto.",
+            "addedAt": "2026-01-04T18:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "links-awakening",
+            "title": "Zelda: Link's Awakening",
+            "platform": "Switch | 2",
+            "tags": [
+                "zelda",
+                "aventura",
+                "remake"
+            ],
+            "cover": "/demo/covers/links-awakening.jpg",
+            "screenshots": [
+                "/demo/screenshots/links-awakening/01.jpg",
+                "/demo/screenshots/links-awakening/02.jpg"
+            ],
+            "description": "Algo confuso pero muy bien hecho.",
+            "score": 83,
+            "playedAt": "2026-01-04",
+            "reviewPath": "review.md",
+            "review": "No jugué al original. Lo noté un poco «deberías de probar a ver qué pasa si le echas sal a las plantas» algunas cosas tuve que mirarlas en guías, quizás por ser de mis primeros desde que era pequeño, no estaba acostumbrado. Me pasó algo parecido al Link Between Worlds, pero no a ese nivel,\nEstilo artístico es lo que más destaca, muy bonito, la música está chula. La dificultad mecánica está bien, ni muy fácil, ni difícil.",
+            "addedAt": "2026-01-04T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "metroid-prime-4",
+            "title": "Metroid Prime 4: Beyond",
+            "platform": "Switch | 2",
+            "tags": [
+                "metroid",
+                "fps",
+                "aventura"
+            ],
+            "cover": "/demo/covers/metroid-prime-4.jpg",
+            "screenshots": [
+                "/demo/screenshots/metroid-prime-4/01.jpg",
+                "/demo/screenshots/metroid-prime-4/02.jpg",
+                "/demo/screenshots/metroid-prime-4/03.jpg",
+                "/demo/screenshots/metroid-prime-4/04.jpg"
+            ],
+            "description": "Algo distinto a los otros 3. Y el desierto, nefasto.",
+            "score": 83,
+            "playedAt": "2026-01-04",
+            "reviewPath": "review.md",
+            "review": "Está bastante bien, es un buen juego y me ha gustado por lo general, pero sí es cierto que se siente algo diferente la experiencia. Me hubiera gustado poder ir a varios mundos, no sólo en uno y menos en una especie de \"lobby\" como es el desierto. Lo jugué como los demás, con controles por movimiento porque al estar acostumbrado, se me da mejor que con joysticks. La música me ha parecido de lo mejor y además gráficamente se ve muy bien.",
+            "addedAt": "2026-01-04T22:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "dragons-dogma-2",
+            "title": "Dragon's Dogma II",
+            "platform": "PC",
+            "tags": [
+                "rpg",
+                "acción",
+                "open-world"
+            ],
+            "cover": "/demo/covers/dragons-dogma-2.jpg",
+            "screenshots": [],
+            "description": "Experiencia singleplayer bastante única",
+            "score": 77,
+            "playedAt": "2026-01-07",
+            "reviewPath": "review.md",
+            "review": "Es un buen juego; puede ser hasta un juego de comedia por las cosas que te pasan. Cada partida es diferente y eso es de lo mejor del juego, varios amigos me comentaron cosas que sólo les había pasado a ellos y cuando te toca pasar por algún acontecimiento así, se te queda en la memoria como un buen recuerdo (aunque el juego te hiciera pasarlo mal, pero es su encanto)\n\nLa historia no está mal, la música muy normal, y las clases muy chulas con sus ataques especiales. Es entretenido.",
+            "addedAt": "2026-01-07T18:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ff7-rebirth",
+            "title": "Final Fantasy VII Rebirth",
+            "platform": "PC",
+            "tags": [
+                "final-fantasy",
+                "rpg",
+                "remake"
+            ],
+            "cover": "/demo/covers/ff7-rebirth.jpg",
+            "screenshots": [],
+            "description": "Al acabar la última cinemática, me levanté y aplaudí.",
+            "score": 100,
+            "playedAt": "2025-08-15",
+            "reviewPath": "review.md",
+            "review": "Hoy día es difícil sorprenderme con un juego o que me llegue emocionalmente, pero este lo ha hecho. Música, arte, guion, personajes, paisajes, la narrativa y como crean de nuevo ese mundo de FFVII. Es una reinvención perfecta. A muchos no les gusta que hayan extendido los lugares de paso o que hayan puesto un relleno, por alargarlo, pero en mi opinión, eso es una de las cosas que más he disfrutado, hacer el mapa al 100%, todos los minijuegos, observar la dirección de arte tranquilamente y no ir con prisas. 100 horas se me hicieron MUY rápidas, quizás las 100 horas más rápidas de todos los juegos que he jugado.\n\nAl Remake le bajé la valoración para dejarle el techo a este (porque me parece una mejoría en lo que ya era el Remake)",
+            "addedAt": "2026-01-07T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "dq1-hd2d",
+            "title": "Dragon Quest I HD-2D",
+            "platform": "Switch | 2",
+            "tags": [
+                "dragon-quest",
+                "rpg",
+                "hd-2d"
+            ],
+            "cover": "/demo/covers/dq1-hd2d.jpg",
+            "screenshots": [
+                "/demo/screenshots/dq1-hd2d/01.jpg",
+                "/demo/screenshots/dq1-hd2d/02.jpg",
+                "/demo/screenshots/dq1-hd2d/03.jpg",
+                "/demo/screenshots/dq1-hd2d/04.jpg",
+                "/demo/screenshots/dq1-hd2d/05.jpg",
+                "/demo/screenshots/dq1-hd2d/06.jpg",
+                "/demo/screenshots/dq1-hd2d/07.jpg",
+                "/demo/screenshots/dq1-hd2d/08.jpg",
+                "/demo/screenshots/dq1-hd2d/09.jpg",
+                "/demo/screenshots/dq1-hd2d/10.jpg",
+                "/demo/screenshots/dq1-hd2d/11.jpg",
+                "/demo/screenshots/dq1-hd2d/12.jpg"
+            ],
+            "description": "Mi primer Dragon Quest.",
+            "score": 88,
+            "playedAt": "2026-01-07",
+            "reviewPath": "review.md",
+            "review": "Muy buena dirección de arte y sobretodo, en comparación con el original, se ve que es un remake muy cuidado y hecho con mucho cariño. Diseño de mazmorras, de ciudades, de personajes. Es bastante complicado y hay que levelear bien.\n\nLa música es bonita pero poco variada. Me gusta cómo termina y cómo da pie al segundo juego.",
+            "addedAt": "2026-01-07T22:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "albw",
+            "title": "Zelda: A Link Between Worlds",
+            "platform": "N3DS",
+            "tags": [
+                "zelda",
+                "aventura",
+                "puzles"
+            ],
+            "cover": "/demo/covers/albw.jpg",
+            "screenshots": [],
+            "description": "De los más difíciles en cuanto a orientarse en mi opinión.",
+            "score": 88,
+            "playedAt": "2026-01-19",
+            "reviewPath": "review.md",
+            "review": "Completado al 100% (obvio miré cosas en guías), pero me ha dado una vibe rara en general,.\n\nLos puzles están muy bien; lo más lioso es saber a dónde ir. El diseño de monstruos y personajes, y sobre todo el final, me ha encantado. Su música es buena y el estilo artístico también. Bastante original la mecánica de convertirse en pintura.",
+            "addedAt": "2026-01-19T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "fe-awakening",
+            "title": "Fire Emblem: Awakening",
+            "kind": "game",
+            "platform": "3DS",
+            "tags": [
+                "fire-emblem",
+                "táctica",
+                "rpg"
+            ],
+            "cover": "/snapshot/media/fe-awakening-cover.png",
+            "screenshots": [],
+            "description": "Mi primer Fire Emblem, y el mejor.",
+            "score": 100,
+            "playedAt": "2026-02-03",
+            "reviewPath": "review.md",
+            "review": "Me ha encantado, no esperaba que me gustara tanto combinar un tablero de táctica con un estilo anime.\n\nHistoria muy buena, la relación escalable entre personajes y la progresión de clases son geniales. El final es complicado. Me ha llamado la atención muchísimo para ser un género en el que no es fácil adentrarse por primera vez. Ha sido una sorpresa gratificante, me gustaría volver a jugarlo por primera vez. Está tan bien hecho que no me queda otra que dejarlo en lo más alto.",
+            "addedAt": "2026-02-03T20:00:00.000Z",
+            "updatedAt": "2026-11-27T23:16:05.126Z",
+            "placeholder": false
+        },
+        {
+            "id": "inazuma-eleven",
+            "title": "Inazuma Eleven",
+            "platform": "NDS",
+            "tags": [
+                "inazuma",
+                "rpg",
+                "fútbol"
+            ],
+            "cover": "/demo/covers/inazuma-eleven.jpg",
+            "screenshots": [],
+            "description": "Primer inazuma.",
+            "score": 91,
+            "playedAt": "2026-02-15",
+            "reviewPath": "review.md",
+            "review": "Primera vez con un Inazuma y, aunque sea de hace casi 20 años, no se me ha hecho ni pesado ni aburrido: más bien todo lo contrario.\n\nLa historia es increíble y me ha gustado bastante esta forma diferente de implementar el fútbol en un videojuego. Pensaba que iba a ser más \"infantil\" pero hay giros de trama importantes y entiendo como un mensaje de: Son niños jugando al fútbol, pero tambíén hay personajes que no hacen cosas de niños.",
+            "addedAt": "2026-02-15T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "oras",
+            "title": "Pokémon Rubí Omega",
+            "platform": "N3DS",
+            "tags": [
+                "pokémon",
+                "rpg",
+                "remake"
+            ],
+            "cover": "/demo/covers/oras.jpg",
+            "screenshots": [],
+            "description": "Remake buenísimo pero hubiera preferido uno del Esmeralda.",
+            "score": 92,
+            "playedAt": "2026-02-27",
+            "reviewPath": "review.md",
+            "review": "No lo jugué de salida, tardé mucho en jugarlo completo.\n\nEs un remake perfecto: no ha perdido lo bueno que tenía la tercera generación. Bien hecha la banda sonora, el mapa, el vuelo libre, las megas y el postgame. Mi segunda gen favorita pero deberían haber sacado un remake del Esmeralda.",
+            "addedAt": "2026-02-27T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokopia",
+            "title": "Pokémon Pokopia",
+            "platform": "Switch | 2",
+            "tags": [
+                "pokémon",
+                "spin-off"
+            ],
+            "cover": "/snapshot/media/pokopia-cover.jpg",
+            "screenshots": [
+                "/demo/screenshots/pokopia/01.jpg",
+                "/demo/screenshots/pokopia/02.jpg",
+                "/demo/screenshots/pokopia/03.jpg",
+                "/demo/screenshots/pokopia/04.jpg",
+                "/demo/screenshots/pokopia/05.jpg",
+                "/demo/screenshots/pokopia/06.jpg",
+                "/demo/screenshots/pokopia/07.png",
+                "/demo/screenshots/pokopia/08.png"
+            ],
+            "description": "El mejor spin-off de Pokémon de nueva generación.",
+            "score": 91,
+            "playedAt": "2026-03-27",
+            "reviewPath": "review.md",
+            "review": "Hay cosas mejorables de eficiencia y calidad de vida.\n\nLa historia es una de las mejores de Pokémon en general y realmente me dejó con un cuerpo raro entre alegría y tristeza. Ahora adoro aún más a los Pokémon y se merecen lo mejor. Me ha encantado.",
+            "addedAt": "2026-03-27T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "platinum",
+            "title": "Pokémon Platino",
+            "platform": "NDS",
+            "tags": [
+                "pokémon",
+                "rpg"
+            ],
+            "cover": "/demo/covers/platinum.jpg",
+            "screenshots": [],
+            "description": "El juego de Pokémon perfecto.",
+            "score": 100,
+            "playedAt": "2009-06-15",
+            "reviewPath": "review.md",
+            "review": "Después de echarle 400h en mi infancia, pensaba que lo tenía sobrevalorado por la nostalgia, pero no.\n\nLa ambientación, toda su banda sonora principalmente de jazz, los legendarios (el trío de la creación y Giratina), todos los diseños de la pokedex regional, el lore más importante de la saga, la Liga, Helio y el Mundo Distorsión, Darkrai mi pokémon favorito, las rutas, el pixel art … Será mejorable para muchos, pero para mí ha sido y será perfecto. Si tuviera que puntuar algo \"negativo\" es que los combates pueden hacerse lentos al bajar la barra de vida pero para mí no es relevante.",
+            "addedAt": "2026-05-26T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "oot-3d",
+            "title": "Zelda: Ocarina of Time 3D",
+            "platform": "N3DS",
+            "tags": [
+                "zelda",
+                "aventura",
+                "remake"
+            ],
+            "cover": "/demo/covers/oot-3d.jpg",
+            "screenshots": [],
+            "description": "No es justo valorarlo a día de hoy",
+            "score": 89,
+            "playedAt": "2026-06-25",
+            "reviewPath": "review.md",
+            "review": "Muy buen juego. La cámara y el fijado a enemigos fueron lo peor. (Aunque fueran innovaciones en el original, también hay que decir que se hacía muy molesto a veces)\n\nEntiendo que para la época estuviera años adelantado y fuera un 10. La valoración es a día de hoy y después de estar acostumbrados a otros juegos (que Ocarina Of Time mismo influyó para ser así) pues es injusta. No jugué al original pero jugando a este habrá sido lo mismo pero con más calidad de vida en el gameplay.",
+            "addedAt": "2026-06-25T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "inazuma-eleven-2",
+            "title": "Inazuma Eleven 2",
+            "platform": "NDS",
+            "tags": [
+                "inazuma",
+                "rpg",
+                "fútbol"
+            ],
+            "cover": "/demo/covers/inazuma-eleven-2.jpg",
+            "screenshots": [],
+            "description": "El más flojo de los 3, y para muchos el mejor.",
+            "score": 85,
+            "playedAt": "2026-07-02",
+            "reviewPath": "review.md",
+            "review": "Prácticamente igual que el primero en gameplay y gráficos, exceptuando la historia: me ha parecido menos interesante y demasiado \"fumada\" en ciertos puntos, aunque mejora al final.\nDe igual forma me ha gustado bastante.",
+            "addedAt": "2026-07-02T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "inazuma-eleven-3",
+            "title": "Inazuma Eleven 3: La Amenaza del Ogro",
+            "platform": "N3DS",
+            "tags": [
+                "inazuma",
+                "rpg",
+                "fútbol"
+            ],
+            "cover": "/snapshot/media/inazuma-eleven-3-cover.png",
+            "screenshots": [],
+            "description": "Mejor que el 1 sólo por pulido, pero no por innovación.",
+            "score": 90,
+            "playedAt": "2026-07-12",
+            "reviewPath": "review.md",
+            "review": "Se nota la mejora general, aunque en mecánicas y gameplay sigue siendo igual. Hay correcciones de calidad de vida que se agradecen.\n\nMe gusta que haya más cinemáticas y más texto. La historia de este es muy buena.",
+            "addedAt": "2026-07-12T20:00:00.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "metal-gear-rising",
+            "title": "Metal Gear Rising: Revengeance",
+            "platform": "PC",
+            "tags": [
+                "metal-gear",
+                "acción",
+                "hack-and-slash"
+            ],
+            "cover": "/demo/covers/metal-gear-rising.jpg",
+            "screenshots": [],
+            "description": "Lo compré porque vi que eran 7h de juego.",
+            "score": 84,
+            "playedAt": "2026-08-17",
+            "reviewPath": "review.md",
+            "review": "Mejora mucho a partir de la mitad, el principio es algo lento. La fluidez de combos y el combate, igual. Los personajes son buenos. Tiene una estética marcada y nicho típica de los 2000s del gaming, Cybercore.\nPunto positivo también la duración, no hay que extender si no hay motivo. La música es buenísima y el trasfondo / los speeches también.",
+            "addedAt": "2026-08-17T01:11:47.000Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "dark-souls-i",
+            "title": "DARK SOULS I",
+            "platform": "PS3",
+            "tags": [],
+            "cover": "/snapshot/media/dark-souls-i-cover-aa507b11d3b2.jpg",
+            "screenshots": [],
+            "description": "Mi primer Souls, a los 14 años. ",
+            "score": 92,
+            "playedAt": "2012-12-12",
+            "reviewPath": "review.md",
+            "review": "No me esperaba nada, no lo conocía casi nadie y fue una de las mayores experiencias en los videojuegos. La manera tan única que tuvo de mostrar su mundo, sus personajes y los enemigos, como todo era un caos, hostilidad, pero encontrabas la paz cuando más lo necesitabas, y sabías que volvería a llegar. ",
+            "addedAt": "2026-11-23T19:06:35.126Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "dark-souls-ii",
+            "title": "DARK SOULS II",
+            "platform": "PS3",
+            "tags": [],
+            "cover": "/snapshot/media/dark-souls-ii-cover.png",
+            "screenshots": [],
+            "description": "Es el peor de los 3, pero sigue siendo bueno.",
+            "score": 88,
+            "playedAt": "2015-03-01",
+            "reviewPath": "review.md",
+            "review": "Se nota un cambio significativo en cuanto a los otros dos Dark Souls, en este fallan cosas como muchísima cantidad innecesaria de \"bosses\", o conexiones sin sentido entre ambas zonas, entre otras cosas. Pero mantiene algo muy importante que es la esencia, esa soledad y el sentimiento de sentirte pequeño e insignificante frente a todo su mundo. Los diseños de las armas y armaduras pueden ser los mejores, y sus DLCs aun siendo muy duros, son buenos.",
+            "addedAt": "2026-11-23T19:12:02.634Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "dark-souls-iii",
+            "title": "DARK SOULS III",
+            "platform": "PC",
+            "tags": [],
+            "cover": "/snapshot/media/dark-souls-iii-cover-d59e91aaa53b.avif",
+            "screenshots": [],
+            "description": "Obra maestra, perfección absoluta.",
+            "score": 100,
+            "playedAt": "2016-04-12",
+            "reviewPath": "review.md",
+            "review": "Mi juego favorito, en general.\n\nLa ambientación, OST, diseños, dirección artística, gameplay, armas y armaduras, bosses, rutas y escenarios, incluso fanservice sobre el Dark Souls 1, entre muchas más cosas, y sobretodo, los DLCs, son la guinda de un pastel ya perfecto. Es todo lo que quería en un videojuego.",
+            "addedAt": "2026-11-23T19:18:55.771Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-rubi",
+            "title": "Pokémon Rubí",
+            "platform": "Game Boy",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-rubi.jpg",
+            "screenshots": [],
+            "description": "La segunda mejor generación Pokémon.",
+            "score": 85,
+            "playedAt": "2004-01-01",
+            "reviewPath": "review.md",
+            "review": "Juego muy bueno, pero acabó su pulido perfecto con Esmeralda.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-zafiro",
+            "title": "Pokémon Zafiro",
+            "platform": "Game Boy",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-zafiro.jpg",
+            "screenshots": [],
+            "description": "La segunda mejor generación Pokémon.",
+            "score": 85,
+            "playedAt": "2004-01-01",
+            "reviewPath": "review.md",
+            "review": "Juego muy bueno, pero acabó su pulido perfecto con Esmeralda.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-esmeralda",
+            "title": "Pokémon Esmeralda",
+            "platform": "Game Boy",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-esmeralda.jpg",
+            "screenshots": [],
+            "description": "\"Too much water\"",
+            "score": 98,
+            "playedAt": "2005-12-11",
+            "reviewPath": "review.md",
+            "review": "El estilo gráfico pixel-art, la OST, los diseños de los pokémon, los eventos del trío de legendarios y por mucho más, es sin duda y creo que objetivamente uno de los mejores juegos de la saga. Para mí, es mi segundo juego favorito de Pokémon. Mucho mejor que Rubí / Zafiro.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-rojo-fuego",
+            "title": "Pokémon Rojo Fuego",
+            "platform": "Game Boy",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-rojo-fuego.jpg",
+            "screenshots": [],
+            "description": "Muy buenos remakes, fueron mis segundos juegos de Pokémon.",
+            "score": 84,
+            "playedAt": "2004-01-01",
+            "reviewPath": "review.md",
+            "review": "No jugué a Pokémon Amarillo. No lo tuve, pero pude usar la GameBoy Color en casa de un vecino algunas veces. Pero este tuvo una mejora diferencial y tengo muy buenos recuerdos.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-verde-hoja",
+            "title": "Pokémon Verde Hoja",
+            "platform": "Game Boy",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-verde-hoja.jpg",
+            "screenshots": [],
+            "description": "Buenos remakes. Fueron mis segundos juegos de Pokémon.",
+            "score": 84,
+            "playedAt": "2004-01-01",
+            "reviewPath": "review.md",
+            "review": "No jugué a Pokémon Amarillo. No lo tuve, pero pude usar la GameBoy Color en casa de un vecino algunas veces. Pero este tuvo una mejora diferencial y tengo muy buenos recuerdos.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-perla",
+            "title": "Pokémon Perla",
+            "platform": "NDS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-perla.jpg",
+            "screenshots": [],
+            "description": "Buenos juegos pero mejorables.",
+            "score": 83,
+            "playedAt": "2007-08-01",
+            "reviewPath": "review.md",
+            "review": "La mejora y la perfección clara es el Platino. Estos fueron un buen predecesor para identificar y tener claro qué cosas había que cambiar. De igual forma, cosas como banda sonora, diseños de pokémon, pixel art, etc, son únicas.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-diamante",
+            "title": "Pokémon Diamante",
+            "platform": "NDS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-diamante.jpg",
+            "screenshots": [],
+            "description": "Buenos juegos pero mejorables.",
+            "score": 83,
+            "playedAt": "2007-08-01",
+            "reviewPath": "review.md",
+            "review": "La mejora y la perfección clara es el Platino. Estos fueron un buen predecesor para identificar y tener claro qué cosas había que cambiar. De igual forma, cosas como banda sonora, diseños de pokémon, pixel art, etc, son únicas.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-blanca-2",
+            "title": "Pokémon Blanca 2",
+            "platform": "NDS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-blanca-2.jpg",
+            "screenshots": [],
+            "description": "No de mis favoritos, pero de los mejores.",
+            "score": 90,
+            "playedAt": "2026-09-06",
+            "reviewPath": "review.md",
+            "review": "Aunque esté en mi top 4, es de los mejores juegos de la saga, para muchos el mejor. Los diseños de algunos pokémon no son de mi agrado, alguna zona se me hizo bastante peasda. Pero por lo general la banda sonora, las rutas, los combates y todo está genial.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-ranger",
+            "title": "Pokémon Ranger",
+            "platform": "NDS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-ranger.jpg",
+            "screenshots": [],
+            "description": "Spin off muy entretenido y original.",
+            "score": 81,
+            "playedAt": "2007-12-11",
+            "reviewPath": "review.md",
+            "review": "Fue algo innovador para la época en cuanto a funciones para ser un Pokémon. Y no sólo con eso, tenía buena historia y la mecánica requería de habilidad y práctica, llegaba a ser complicado a veces.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-ranger-almia",
+            "title": "Pokémon Ranger: Sombras de Almia",
+            "platform": "NDS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-ranger-almia.jpg",
+            "screenshots": [],
+            "description": "El pilar izquierdo de los spin off de Pokémon.",
+            "score": 89,
+            "playedAt": "2008-12-11",
+            "reviewPath": "review.md",
+            "review": "Mejoró bastante respecto al Ranger anterior,  coincidía en plena época de la cuarta generación, tenía de protagonista a Darkrai (mi pokémon favorito desde entonces), y nueva historia. ",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-y",
+            "title": "Pokémon Y",
+            "platform": "N3DS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-y.jpg",
+            "screenshots": [],
+            "description": "No es tan malo como dicen.",
+            "score": 87,
+            "playedAt": "2021-11-10",
+            "reviewPath": "review.md",
+            "review": "Realmente es un buen juego, todo está muy bien exceptuando la dificultad, si Pokémon ya era fácil en general, con este se vuelve aún más. Es verdad que aunque tiene diseños interesantes, no son de los mejores, pero las ciudades y rutas están muy chulas, además añaden megaevoluciones. La banda sonora es top también. Yveltal GOAT.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-luna",
+            "title": "Pokémon Luna",
+            "platform": "N3DS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/snapshot/media/pokemon-luna-cover.png",
+            "screenshots": [],
+            "description": "Para mí, top 3.",
+            "score": 91,
+            "playedAt": "2016-11-23",
+            "reviewPath": "review.md",
+            "review": "Es extraño porque me gustó mucho en su salida y es de los que mejores recuerdos tengo al jugarlo, incluso habiendo sido la peor temporada de mi vida. Me ayudó en aquel entonces. Luego, empecé a verlo \"peor\" incluso le tiré hate pero de nuevo volvió la opinión de que es increíble. El entorno tropical es por lo general de lo que menos me gusta en juegos pero, Pokémon Sol y Luna tienen un algo, un sentimiento diferente que hace que me guste. Los diseños están muy chulos habiendo excepciones y es una aventura muy característica.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-ultra-luna",
+            "title": "Pokémon Ultra Luna",
+            "platform": "N3DS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/snapshot/media/pokemon-ultra-luna-cover.png",
+            "screenshots": [],
+            "description": "Downgrade del principal.",
+            "score": 84,
+            "playedAt": "2017-11-10",
+            "reviewPath": "review.md",
+            "review": "Se cargaron un poco la historia del original, y aunque no esté mal, quisieron mejorar cosas tocando donde no debían. Los ultraumbrales tampoco fue la mejor mecánica de encuentro de legendarios. Aún así, al mantener gran parte del juego original, también mantiene parte de su nota.\n\nEste lo jugué una semana antes de que saliera, y luego, me lo compré.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-md-azul",
+            "title": "Pokémon Mundo Misterioso: Equipo de Rescate Azul",
+            "platform": "NDS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-md-azul.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-md-tiempo",
+            "title": "Pokémon Mundo Misterioso: Exploradores del Tiempo",
+            "platform": "NDS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-md-tiempo.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-md-cielo",
+            "title": "Pokémon Mundo Misterioso: Exploradores del Cielo",
+            "platform": "NDS",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-md-cielo.jpg",
+            "screenshots": [],
+            "description": "El pilar derecho de los spin off de Pokémon.",
+            "score": 91,
+            "playedAt": "2009-11-20",
+            "reviewPath": "review.md",
+            "review": "Es uno de los mejores juegos de Pokémon incluso si se comparara con los de la línea principal. La historia es conmovedora, la aventura es súper inmersiva, la dificultad es notable, la banda sonora y la personalidad de los Pokémon al comunicarse, hacen que sea un juego que destaque en todo, muy completo.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-battle-revolution",
+            "title": "Pokémon Battle Revolution",
+            "platform": "WII",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/demo/covers/pokemon-battle-revolution.jpg",
+            "screenshots": [],
+            "description": "El mejor juego de combates Pokémon",
+            "score": 87,
+            "playedAt": "2007-12-11",
+            "reviewPath": "review.md",
+            "review": "Te podrá gustar más Colosseum, o Champions.. Pero este sin duda, para muchos ha sido el mejor. Doblaje al castellano, animaciones únicas y muy bien elaboradas, conexión global, conexión con tu juego Diamante/Perla/Platino en NDS... ",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "pokemon-escudo",
+            "title": "Pokémon Escudo",
+            "platform": "Switch | 2",
+            "tags": [
+                "pokémon"
+            ],
+            "cover": "/snapshot/media/pokemon-escudo-cover.png",
+            "screenshots": [],
+            "description": "Buen juego, sin más.",
+            "score": 79,
+            "playedAt": "2019-11-15",
+            "reviewPath": "review.md",
+            "review": "La región es bonita, las estructuras y a veces incluso el paisaje y el estilo gráfico, pero zonas como el área silvestre o el lugar de combate contra el líder de tipo dragón, o la poca dificultad del juego.. Hay alguna cosa muy chula como el combate y el escenario de Rose, o algunos diseños de pokémon como Copperajah o Grimmsnarl, entre otros.",
+            "addedAt": "2026-11-23T23:10:55.372Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ratchet-1",
+            "title": "Ratchet & Clank",
+            "platform": "PS2",
+            "tags": [
+                "ratchet"
+            ],
+            "cover": "/demo/covers/ratchet-1.jpg",
+            "screenshots": [],
+            "description": "De mis primeros juegos de PS2",
+            "score": 85,
+            "playedAt": "2004-01-01",
+            "reviewPath": "review.md",
+            "review": "Me metió en su mundo junto a su gameplay y personalidad de los protagonistas. Encima doblado al castellano. recuerdo tardes yendo a casa de amigos y compis de clase porque también lo jugaban.",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ratchet-going-commando",
+            "title": "Ratchet & Clank 2: Totalmente A Tope",
+            "platform": "PS2",
+            "tags": [
+                "ratchet"
+            ],
+            "cover": "/demo/covers/ratchet-going-commando.jpg",
+            "screenshots": [],
+            "description": "El favorito de muchos, no el mío.",
+            "score": 86,
+            "playedAt": "2005-01-01",
+            "reviewPath": "review.md",
+            "review": "Continuó muy bien a la primera entrega, expandía el mundo, sus armas y la historia, por lo general lo demás era igual. Muy bueno.",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ratchet-up-your-arsenal",
+            "title": "Ratchet & Clank 3: Armados Hasta Los Dientes",
+            "platform": "PS2",
+            "tags": [
+                "ratchet"
+            ],
+            "cover": "/demo/covers/ratchet-up-your-arsenal.jpg",
+            "screenshots": [],
+            "description": "Para mí el culmen de la saga.",
+            "score": 89,
+            "playedAt": "2006-01-01",
+            "reviewPath": "review.md",
+            "review": "El mejor por nostalgia pero también siendo realista. era una mejora de todo lo anterior, se notaba más avanzado en todos sus apartados además de añadir uno de los mejores lugares: Nación Aniquilación. Como ya puse en su correspondiente reseña, objetivamente para mí el mejor era este hasta que salió Una Dimensión a Parte.",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ratchet-gladiator",
+            "title": "Ratchet: Gladiator",
+            "platform": "PS2",
+            "tags": [
+                "ratchet"
+            ],
+            "cover": "/demo/covers/ratchet-gladiator.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "ratchet-size-matters",
+            "title": "Ratchet & Clank: El Tamaño Importa",
+            "platform": "PSP",
+            "tags": [
+                "ratchet"
+            ],
+            "cover": "/snapshot/media/ratchet-size-matters-cover.png",
+            "screenshots": [],
+            "description": "No sé cuántas veces me lo habré pasado",
+            "score": 82,
+            "playedAt": "2007-05-16",
+            "reviewPath": "review.md",
+            "review": "Recuerdo un verano con mi PSP, re-jugué una y otra vez este juego y la parte que más recuerdo (no sé por qué) era un boss tractor/excavadora voladora en movimiento mientras Ratchet iba corriendo por una cosecha.",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "ratchet-all-4-one",
+            "title": "Ratchet & Clank: All 4 One",
+            "platform": "PS3",
+            "tags": [
+                "ratchet"
+            ],
+            "cover": "/demo/covers/ratchet-all-4-one.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "mh-freedom-unite",
+            "title": "Monster Hunter Freedom Unite",
+            "platform": "PSP",
+            "tags": [
+                "monster-hunter"
+            ],
+            "cover": "/demo/covers/mh-freedom-unite.jpg",
+            "screenshots": [],
+            "description": "Lo jugué menos que los demás",
+            "score": 83,
+            "playedAt": "2014-01-01",
+            "reviewPath": "review.md",
+            "review": "Después del MH3rd, decidí jugar otros, aunque ya no con los ojos de la primera vez. Este me pareció muy chulo pero no terminaba de encajar con ese lugar al que estaba acostumbrado y parecía un hogar con aguas termales y bambú. Este en plena tundra, sin muchos en la aldea, donde el Tigrex era la estrella, me dejaba algo frío (?) y aunque jugué, no terminó de engancharme.",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "mh-portable-3rd",
+            "title": "Monster Hunter Portable 3rd",
+            "platform": "PSP",
+            "tags": [
+                "monster-hunter"
+            ],
+            "cover": "/demo/covers/mh-portable-3rd.jpg",
+            "screenshots": [],
+            "description": "Mi primer Monster Hunter",
+            "score": 91,
+            "playedAt": "2011-06-17",
+            "reviewPath": "review.md",
+            "review": "Es de los juegos que más recuerdos me trae de mi infancia (Empezó el boom de YouTube, el Real Madrid de Mourinho, el instituto, etc)\n\nY aunque para muchos entiendo que se quede corto, por cantidad de contenido o dificultad relativamente baja. A mí me pareció muy bonito, entretenido y al ser el primero, lo veo con mejores ojos.\nLo jugué pirata con muchos amigos y mis primos porque no salió nunca oficialmente en Europa. Así que nos conectábamos y jugábamos en conexión local, siempre en persona con nuestras PSP. Aún tengo la partidas guardada, casi 300 horas. \nHabía mapas nuevos muy chulos como el bosque de luciérnagas donde estaba el Jinouga (Zinogre) o el Aoashira (Arzuros) y los monstruo finales eran increíbles: Alatreon, Ukanlos, Akantor y Amatsumagatsuchi (uno de mis favoritos de la franquicia).",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "mh-tri",
+            "title": "Monster Hunter Tri",
+            "platform": "WII",
+            "tags": [
+                "monster-hunter"
+            ],
+            "cover": "/demo/covers/mh-tri.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "mh-generations-ultimate",
+            "title": "Monster Hunter Generations Ultimate",
+            "platform": "Switch | 2",
+            "tags": [
+                "monster-hunter"
+            ],
+            "cover": "/demo/covers/mh-generations-ultimate.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "mh-stories",
+            "title": "Monster Hunter Stories",
+            "platform": "N3DS",
+            "tags": [
+                "monster-hunter"
+            ],
+            "cover": "/demo/covers/mh-stories.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "mh-rise-sunbreak",
+            "title": "Monster Hunter Rise: Sunbreak",
+            "platform": "Switch | 2",
+            "tags": [
+                "monster-hunter"
+            ],
+            "cover": "/snapshot/media/mh-rise-sunbreak-cover.png",
+            "screenshots": [],
+            "description": "",
+            "score": 80,
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "mh-wilds",
+            "title": "Monster Hunter Wilds",
+            "platform": "PC",
+            "tags": [
+                "monster-hunter"
+            ],
+            "cover": "/demo/covers/mh-wilds.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "mh-iceborne",
+            "title": "Monster Hunter World: Iceborne",
+            "platform": "PC",
+            "tags": [
+                "monster-hunter"
+            ],
+            "cover": "/demo/covers/mh-iceborne.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "ff7-dirge-of-cerberus",
+            "title": "Dirge of Cerberus: Final Fantasy VII",
+            "platform": "PS2",
+            "tags": [
+                "final-fantasy"
+            ],
+            "cover": "/demo/covers/ff7-dirge-of-cerberus.jpg",
+            "screenshots": [],
+            "description": "Carne de remake",
+            "score": 72,
+            "playedAt": "2008-01-01",
+            "reviewPath": "review.md",
+            "review": "Me da rabia porque es de mis personajes favoritos de los Final Fantasy, y el juego no le hace justicia, es un poco vacío, mal estructurado, sin lore realmente bien implementado. Por eso, espero que dentro de no mucho sepan hacerle un remake como se merece.",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "dissidia-ff",
+            "title": "Dissidia Final Fantasy",
+            "platform": "PSP",
+            "tags": [
+                "final-fantasy"
+            ],
+            "cover": "/demo/covers/dissidia-ff.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:37:51.601Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "ratchet-tools-of-destruction",
+            "title": "Ratchet & Clank: Las herramientas de la destrucción",
+            "platform": "PS3",
+            "tags": [
+                "ratchet"
+            ],
+            "cover": "/demo/covers/ratchet-tools-of-destruction.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-23T23:56:50.373Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "ratchet-quest-for-booty",
+            "title": "Ratchet & Clank Future: La búsqueda del tesoro",
+            "platform": "PS3",
+            "tags": [
+                "ratchet"
+            ],
+            "cover": "/demo/covers/ratchet-quest-for-booty.jpg",
+            "screenshots": [],
+            "description": "Un juego simple y en la línea.",
+            "score": 78,
+            "playedAt": "2014-01-01",
+            "reviewPath": "review.md",
+            "review": "No innova en nada, es el juego más corto de las entregas en PS3, simplemente, entretenido.",
+            "addedAt": "2026-11-23T23:56:50.373Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "god-of-war",
+            "title": "God of War",
+            "platform": "PS2",
+            "tags": [
+                "god-of-war"
+            ],
+            "cover": "/demo/covers/god-of-war.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "god-of-war-2",
+            "title": "God of War II",
+            "platform": "PS2",
+            "tags": [
+                "god-of-war"
+            ],
+            "cover": "/demo/covers/god-of-war-2.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "god-of-war-ghost-of-sparta",
+            "title": "God of War: Ghost of Sparta",
+            "platform": "PSP",
+            "tags": [
+                "god-of-war"
+            ],
+            "cover": "/demo/covers/god-of-war-ghost-of-sparta.jpg",
+            "screenshots": [],
+            "description": "Una de las dos joyas de GOW en PSP",
+            "score": 88,
+            "playedAt": "2010-11-20",
+            "reviewPath": "review.md",
+            "review": "Ese comienzo con un paneo de cámara desde la mitad de la cara de Kratos hacia un plano general del barco en pleno temporal para comenzar con el gameplay mientras suena el tema del inicio de GOW es completamente cine.\nAl igual que en Chain of Olympus, se manienen los mismos controles, el gameplay es igual, quizás se ve algo mejor gráficamente pero son juegos muy parecidos, ya que guste más uno u otro es gusto del jugador pero no hay duda de que este es otro banger.",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "god-of-war-chains-of-olympus",
+            "title": "God of War: Chains of Olympus",
+            "platform": "PSP",
+            "tags": [
+                "god-of-war"
+            ],
+            "cover": "/demo/covers/god-of-war-chains-of-olympus.jpg",
+            "screenshots": [],
+            "description": "Una de las dos joyas de GOW en PSP",
+            "score": 90,
+            "playedAt": "2008-07-12",
+            "reviewPath": "review.md",
+            "review": "Uno de los mejores juegos del catálogo de PSP.\nDopamina de buena calidad, un gameplay perfecto, la historia y escenarios, el doblaje al castellano, los míticos quick-events, el escalado de nivel de Kratos y la música, todo junto es el pack perfecto para matar a Dioses.",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "god-of-war-3",
+            "title": "God of War III",
+            "platform": "PS3",
+            "tags": [
+                "god-of-war"
+            ],
+            "cover": "/demo/covers/god-of-war-3.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "sly-racoon",
+            "title": "Sly Raccoon",
+            "platform": "PS2",
+            "tags": [
+                "sly"
+            ],
+            "cover": "/demo/covers/sly-racoon.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "sly-2",
+            "title": "Sly 2: Band of Thieves",
+            "platform": "PS2",
+            "tags": [
+                "sly"
+            ],
+            "cover": "/demo/covers/sly-2.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "sly-3",
+            "title": "Sly 3: Honor Entre Ladrones",
+            "platform": "PS2",
+            "tags": [
+                "sly"
+            ],
+            "cover": "/demo/covers/sly-3.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "devil-may-cry",
+            "title": "Devil May Cry",
+            "platform": "PS2",
+            "tags": [
+                "devil-may-cry"
+            ],
+            "cover": "/demo/covers/devil-may-cry.jpg",
+            "screenshots": [],
+            "description": "Fue un descubrimiento especial",
+            "score": 89,
+            "playedAt": "2005-01-01",
+            "reviewPath": "review.md",
+            "review": "Un estilo y un gameplay al que en ese entonces no estaba habituado, no sé bien cómo lo compré, quizás lo alquilé en un videoclub para decidir si hacerlo. Escenarios míticos, estética completamente marcada un estilo Castlevania pero con un twist. ",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "devil-may-cry-2",
+            "title": "Devil May Cry 2",
+            "platform": "PS2",
+            "tags": [
+                "devil-may-cry"
+            ],
+            "cover": "/demo/covers/devil-may-cry-2.jpg",
+            "screenshots": [],
+            "description": "El más flojo",
+            "score": 81,
+            "playedAt": "2006-01-01",
+            "reviewPath": "review.md",
+            "review": "No está mal pero es el menos interesante de la trilogía, la historia es difusa y si no recuerdo mal, muy poco canónica, se sentía como un juego de relleno.",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "devil-may-cry-3",
+            "title": "Devil May Cry 3: Dante's Awakening",
+            "platform": "PS2",
+            "tags": [
+                "devil-may-cry"
+            ],
+            "cover": "/demo/covers/devil-may-cry-3.jpg",
+            "screenshots": [],
+            "description": "Peak absoluto",
+            "score": 93,
+            "playedAt": "2007-01-01",
+            "reviewPath": "review.md",
+            "review": "El mejor juego de la trilogía y quizás de la saga. La banda sonora impecable, el gameplay igual, los escenarios también. Es un conjunto mejorado de lo aprendido con las dos entregas anteriores. Fue el primero al que jugué.",
+            "addedAt": "2026-11-24T00:09:45.457Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "demons-souls",
+            "title": "Demon's Souls",
+            "platform": "PS3",
+            "tags": [
+                "souls"
+            ],
+            "cover": "/demo/covers/demons-souls.jpg",
+            "screenshots": [],
+            "description": "Este fué realmente mi primer contacto con los Souls",
+            "score": 84,
+            "playedAt": "2010-09-09",
+            "reviewPath": "review.md",
+            "review": "Aunque en la reseña de Dark Souls pusiera que fue mi primera vez en un Souls, es porque fue la primera vez que completé uno, este lo jugué bastante pero no lo acabé, creo recordar. Y sinceramente, no me terminaba de convencer, sí lo notaba frustrante (a mal) y demasiado tosco incluso para la época que era (que debería ser algo normal). ",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "daxter",
+            "title": "Daxter",
+            "platform": "PSP",
+            "tags": [
+                "jak"
+            ],
+            "cover": "/demo/covers/daxter.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "soulcalibur-broken-destiny",
+            "title": "SoulCalibur: Broken Destiny",
+            "platform": "PSP",
+            "tags": [
+                "soulcalibur"
+            ],
+            "cover": "/demo/covers/soulcalibur-broken-destiny.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "prince-of-persia-revelations",
+            "title": "Prince of Persia: Revelations",
+            "platform": "PSP",
+            "tags": [
+                "prince-of-persia"
+            ],
+            "cover": "/demo/covers/prince-of-persia-revelations.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "invizimals",
+            "title": "Invizimals",
+            "platform": "PSP",
+            "tags": [
+                "invizimals"
+            ],
+            "cover": "/demo/covers/invizimals.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "invizimals-shadow-zone",
+            "title": "Invizimals: Shadow Zone",
+            "platform": "PSP",
+            "tags": [
+                "invizimals"
+            ],
+            "cover": "/demo/covers/invizimals-shadow-zone.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "chaos-legion",
+            "title": "Chaos Legion",
+            "platform": "PS2",
+            "tags": [
+                "chaos-legion"
+            ],
+            "cover": "/demo/covers/chaos-legion.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "zelda-spirit-tracks",
+            "title": "Zelda: Spirit Tracks",
+            "platform": "NDS",
+            "tags": [
+                "zelda"
+            ],
+            "cover": "/demo/covers/zelda-spirit-tracks.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "zelda-phantom-hourglass",
+            "title": "Zelda: Phantom Hourglass",
+            "platform": "NDS",
+            "tags": [
+                "zelda"
+            ],
+            "cover": "/demo/covers/zelda-phantom-hourglass.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "metroid-prime-3",
+            "title": "Metroid Prime 3: Corruption",
+            "platform": "WII",
+            "tags": [
+                "metroid"
+            ],
+            "cover": "/demo/covers/metroid-prime-3.jpg",
+            "screenshots": [],
+            "description": "Personalmente, mi Metroid favorito.",
+            "score": 92,
+            "playedAt": "2008-01-01",
+            "reviewPath": "review.md",
+            "review": "Supongo que es la nostalgia de ser mi primer Metroid completado y de la experiencia 3D, junto a los controles por movimiento de WII. Sin guías y rompiéndome la cabeza de chico, junto a mis vecinos que también lo jugaban. Lugares como Elysia y su soundtrack o la pelea final contra Samus Oscura y la UA. Muy chulo. \n\nMe lo pasé en 'Hipermodo' con 10 añintos ",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "metroid-dread",
+            "title": "Metroid Dread",
+            "platform": "Switch | 2",
+            "tags": [
+                "metroid"
+            ],
+            "cover": "/demo/covers/metroid-dread.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "metroid-fusion",
+            "title": "Metroid Fusion",
+            "platform": "Game Boy",
+            "tags": [
+                "metroid"
+            ],
+            "cover": "/demo/covers/metroid-fusion.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "metroid-prime-hunters",
+            "title": "Metroid Prime Hunters",
+            "platform": "NDS",
+            "tags": [
+                "metroid"
+            ],
+            "cover": "/demo/covers/metroid-prime-hunters.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "classic-nes-mario-bros",
+            "title": "Classic NES Series: Mario Bros.",
+            "platform": "Game Boy",
+            "tags": [
+                "mario"
+            ],
+            "cover": "/demo/covers/classic-nes-mario-bros.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "super-mario-advance-4",
+            "title": "Super Mario Advance 4: Super Mario Bros. 3",
+            "platform": "Game Boy",
+            "tags": [
+                "mario"
+            ],
+            "cover": "/demo/covers/super-mario-advance-4.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "super-mario-64-ds",
+            "title": "Super Mario 64 DS",
+            "platform": "NDS",
+            "tags": [
+                "mario"
+            ],
+            "cover": "/demo/covers/super-mario-64-ds.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "new-super-mario-bros",
+            "title": "New Super Mario Bros.",
+            "platform": "NDS",
+            "tags": [
+                "mario"
+            ],
+            "cover": "/demo/covers/new-super-mario-bros.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "new-super-mario-bros-wii",
+            "title": "New Super Mario Bros. Wii",
+            "platform": "WII",
+            "tags": [
+                "mario"
+            ],
+            "cover": "/demo/covers/new-super-mario-bros-wii.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "shin-chan-shock-gahn",
+            "title": "Shin Chan: Contra los muñecos de Shock Gahn",
+            "platform": "Game Boy",
+            "tags": [
+                "shin-chan"
+            ],
+            "cover": "/demo/covers/shin-chan-shock-gahn.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "spyro-fusion",
+            "title": "Spyro Fusion",
+            "platform": "Game Boy",
+            "tags": [
+                "spyro"
+            ],
+            "cover": "/demo/covers/spyro-fusion.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "smash-bros-brawl",
+            "title": "Super Smash Bros. Brawl",
+            "platform": "WII",
+            "tags": [
+                "smash"
+            ],
+            "cover": "/demo/covers/smash-bros-brawl.jpg",
+            "screenshots": [],
+            "description": "",
+            "score": 92,
+            "playedAt": "2008-12-11",
+            "reviewPath": "review.md",
+            "review": "Si hay que empezar destacando algo, se empieza por el principio, el intro. Es probablemente uno de los mejores temas de la industria de los videojueogs.",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "animal-crossing-wild-world",
+            "title": "Animal Crossing: Wild World",
+            "platform": "NDS",
+            "tags": [
+                "animal-crossing"
+            ],
+            "cover": "/demo/covers/animal-crossing-wild-world.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "animal-crossing-city",
+            "title": "Animal Crossing: Let's Go to the City",
+            "platform": "WII",
+            "tags": [
+                "animal-crossing"
+            ],
+            "cover": "/demo/covers/animal-crossing-city.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "animal-crossing-new-horizons",
+            "title": "Animal Crossing: New Horizons",
+            "platform": "Switch | 2",
+            "tags": [
+                "animal-crossing"
+            ],
+            "cover": "/demo/covers/animal-crossing-new-horizons.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "nintendogs-dachshund",
+            "title": "Nintendogs: Dachshund & Friends",
+            "platform": "NDS",
+            "tags": [
+                "nintendogs"
+            ],
+            "cover": "/demo/covers/nintendogs-dachshund.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "drawn-to-life",
+            "title": "Drawn to Life",
+            "platform": "NDS",
+            "tags": [
+                "drawn-to-life"
+            ],
+            "cover": "/demo/covers/drawn-to-life.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "dinosaur-king",
+            "title": "Dinosaur King",
+            "platform": "NDS",
+            "tags": [
+                "dinosaur-king"
+            ],
+            "cover": "/demo/covers/dinosaur-king.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "sonic-advance-2",
+            "title": "Sonic Advance 2",
+            "platform": "Game Boy",
+            "tags": [
+                "sonic"
+            ],
+            "cover": "/demo/covers/sonic-advance-2.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "sonic-heroes",
+            "title": "Sonic Heroes",
+            "platform": "PS2",
+            "tags": [
+                "sonic"
+            ],
+            "cover": "/demo/covers/sonic-heroes.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "sonic-unleashed",
+            "title": "Sonic Unleashed",
+            "platform": "WII",
+            "tags": [
+                "sonic"
+            ],
+            "cover": "/demo/covers/sonic-unleashed.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "shadow-the-hedgehog",
+            "title": "Shadow the Hedgehog",
+            "platform": "PS2",
+            "tags": [
+                "sonic"
+            ],
+            "cover": "/demo/covers/shadow-the-hedgehog.jpg",
+            "screenshots": [],
+            "description": "El juego que va más duro",
+            "score": 73,
+            "playedAt": "2010-05-01",
+            "reviewPath": "review.md",
+            "review": "Pistolas, motos, explosiones, heavy metal. No hay más que añadir.\n\nRecuerdo que me resultaba algo confuso porque había zonas que no sabía cómo avanzar. El juego estaba entretenido, era dopamina pura, no de los mejores pero sí puede ser el más mítico // original // memorable por su personalidad en cuanto a los otros juegos de la saga Sonic.",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "kingdom-hearts",
+            "title": "Kingdom Hearts",
+            "platform": "PS2",
+            "tags": [
+                "kingdom-hearts"
+            ],
+            "cover": "/demo/covers/kingdom-hearts.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "kingdom-hearts-bbs",
+            "title": "Kingdom Hearts: Birth by Sleep",
+            "platform": "PSP",
+            "tags": [
+                "kingdom-hearts"
+            ],
+            "cover": "/demo/covers/kingdom-hearts-bbs.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "dbz-budokai-3",
+            "title": "Dragon Ball Z: Budokai 3",
+            "platform": "PS2",
+            "tags": [
+                "dragon-ball"
+            ],
+            "cover": "/demo/covers/dbz-budokai-3.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "dbz-tenkaichi-tag-team",
+            "title": "Dragon Ball Z: Tenkaichi Tag Team",
+            "platform": "PSP",
+            "tags": [
+                "dragon-ball"
+            ],
+            "cover": "/demo/covers/dbz-tenkaichi-tag-team.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "dbz-budokai-tenkaichi",
+            "title": "Dragon Ball Z: Budokai Tenkaichi",
+            "platform": "PS2",
+            "tags": [
+                "dragon-ball"
+            ],
+            "cover": "/demo/covers/dbz-budokai-tenkaichi.jpg",
+            "screenshots": [],
+            "description": "",
+            "reviewPath": "review.md",
+            "review": "",
+            "addedAt": "2026-11-24T00:34:55.391Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "kind": "game"
+        },
+        {
+            "id": "final-fantasy-crisis-core",
+            "title": "FINAL FANTASY VII CRISIS CORE",
+            "platform": "PSP",
+            "tags": [],
+            "cover": "/snapshot/media/final-fantasy-crisis-core-cover.webp",
+            "screenshots": [],
+            "description": "De mis primeras penas en los videojuegos.",
+            "score": 89,
+            "playedAt": "2013-08-15",
+            "reviewPath": "review.md",
+            "review": "Contando con que en esa época de pequeño no estaba acostumbrado a juegos que terminaran emocionalmente diferente a lo típico entre lo que jugaba, este fue el primero o de los primeros que me hizo soltar una lagrimita con el final porque no me lo esperaba. Habiéndome visto la película Advent Children antes de eso, tenía un contexto sin haber jugado a nada de FFVII.",
+            "addedAt": "2026-11-24T15:56:41.322Z",
+            "updatedAt": "2026-11-27T18:28:24.514Z",
+            "placeholder": false,
+            "kind": "game"
+        },
+        {
+            "id": "zelda-ocarina-of-time-remake",
+            "title": "Zelda: Ocarina of Time Remake",
+            "kind": "game",
+            "platform": "Switch | 2",
+            "tags": [],
+            "cover": "/snapshot/media/zelda-ocarina-of-time-remake-cover.png",
+            "screenshots": [
+                "/demo/screenshots/oot-3d/01.jpg",
+                "/demo/screenshots/oot-3d/02.jpg",
+                "/demo/screenshots/oot-3d/03.jpg",
+                "/demo/screenshots/oot-3d/04.jpg",
+                "/demo/screenshots/oot-3d/05.jpg",
+                "/demo/screenshots/oot-3d/06.jpg",
+                "/demo/screenshots/oot-3d/07.jpg",
+                "/demo/screenshots/oot-3d/08.jpg",
+                "/demo/screenshots/oot-3d/09.jpg",
+                "/demo/screenshots/oot-3d/10.jpg",
+                "/demo/screenshots/oot-3d/11.jpg",
+                "/demo/screenshots/oot-3d/12.jpg",
+                "/demo/screenshots/oot-3d/13.jpg",
+                "/demo/screenshots/oot-3d/14.jpg",
+                "/demo/screenshots/oot-3d/15.jpg",
+                "/demo/screenshots/oot-3d/16.jpg",
+                "/demo/screenshots/oot-3d/17.jpg",
+                "/demo/screenshots/oot-3d/18.jpg",
+                "/demo/screenshots/oot-3d/19.jpg",
+                "/demo/screenshots/oot-3d/20.jpg",
+                "/demo/screenshots/oot-3d/21.jpg",
+                "/demo/screenshots/oot-3d/22.jpg"
+            ],
+            "description": "La definición de 'Videojuego'",
+            "score": 100,
+            "playedAt": "2026-11-20",
+            "reviewPath": "review.md",
+            "review": "Aunque sea un remake, al final la historia y la forma de jugarlo es igual que el de 1998, y casi 20 años después, con unos retoques, podría ser perfectamente un GOTY en esta época si hubiera sido un juego nuevo. Remake que mejora mucho lo que conocía de 3DS. Hyrule se siente más vivo, los escenarios ganan presencia, los NPC reaccionan a lo que pasa y la historia pesa más aún con las cinemáticas, doblaje y música (incluida alguna pieza nueva) . No tenía prisa por terminarlo, me apetecía quedarme explorando, volver a sitios con herramientas nuevas y recorrer el mapa a mi ritmo.\n\nEn control, el salto de calidad de vida es enorme, cámara libre, movilidad más natural, inventario más práctico y giroscopio. A causa de eso, con la cámara puedes leer el entorno entero, localizar elementos que antes costaban y resolver puzles más rápido, los combates también pierden dificultad. Los templos siguen bien construidos, \n\nAlguna cosa negativa como que no han equilibrado el hacer el juego más cómodo con un poquito de dificultad extra en los enemigos, una ranura de guardado de más y no haber puesto la Master Quest.",
+            "addedAt": "2026-11-27T16:53:50.943Z",
+            "updatedAt": "2026-11-27T23:17:15.642Z",
+            "placeholder": false
+        }
+    ],
+    "updatedAt": "2026-11-28T00:07:36.000Z"
+}

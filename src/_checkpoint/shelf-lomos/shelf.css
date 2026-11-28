@@ -1,0 +1,430 @@
+/* —— Shelf —— */
+.library-stage {
+  margin-top: 4px;
+  padding: 28px 24px 36px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, #16161b 0%, #0e0e12 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  overflow: visible;
+}
+
+.shelf-room {
+  position: relative;
+  margin-top: 4px;
+  overflow: visible;
+}
+
+.shelf-row {
+  position: relative;
+  margin-bottom: 20px;
+  overflow: visible;
+}
+
+.shelf-row:last-child {
+  margin-bottom: 4px;
+}
+
+.shelf-stage {
+  position: relative;
+  padding: 36px 4px 18px;
+  overflow: visible;
+}
+
+.shelf-plank {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 16px;
+  border-radius: 2px;
+  background:
+    linear-gradient(180deg, #2a2a30 0%, #16161a 55%, #0e0e11 100%);
+  box-shadow:
+    0 10px 28px var(--shadow),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.shelf-plank::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -10px 0;
+  height: 10px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35), transparent);
+}
+
+/* hueco bajo la balda para el texto del juego activo */
+.shelf-caption {
+  position: relative;
+  min-height: 0;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition:
+    min-height 0.35s var(--ease-out),
+    max-height 0.35s var(--ease-out),
+    opacity 0.25s var(--ease-out),
+    padding 0.35s var(--ease-out);
+}
+
+.shelf-row.has-preview .shelf-caption {
+  min-height: 168px;
+  max-height: 220px;
+  opacity: 1;
+  padding: 14px 8px 18px;
+}
+
+.shelf-touch-hint {
+  display: none;
+  margin: 0 0 10px;
+  padding: 0 4px;
+  color: var(--text-muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.spine-rail {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  flex-wrap: nowrap;
+  gap: 10px;
+  width: 100%;
+  min-height: calc(var(--spine-height) + 48px);
+  /* margen derecho mínimo para el pull 3D; la balda se llena de lomos */
+  padding: 48px 64px 12px 4px;
+  perspective: 1600px;
+  perspective-origin: 18% 42%;
+  overflow: visible;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.book-slot {
+  position: relative;
+  width: var(--spine-width);
+  height: var(--spine-height);
+  flex: 0 0 auto;
+  z-index: 1;
+}
+
+/* Solo JS (.is-active): el :hover CSS peleaba en el hueco entre lomos y parpadeaba */
+.book-slot.is-active {
+  z-index: 20;
+}
+
+/* Zona invisible sobre la portada abierta para no perder el hover */
+.book-slot.is-active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -12px;
+  width: calc(var(--cover-width) * 1.2 + 28px);
+  height: calc(var(--spine-height) * 1.2 + 56px);
+  z-index: 0;
+}
+
+.book {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: var(--spine-width);
+  height: var(--spine-height);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  transform: translate3d(0, 0, 0) rotateY(0deg);
+  transition: transform 0.65s var(--ease-out);
+  z-index: 1;
+}
+
+/*
+  scale() solo afecta X/Y — tras rotateY la anchura de la portada vive en Z
+  y no se escala → estirado vertical. scale3d escala los 3 ejes.
+*/
+.book-slot.is-active .book {
+  transform: translate3d(12px, -24px, 120px) rotateY(-90deg) scale3d(1.15, 1.15, 1.15);
+}
+
+.book-face {
+  position: absolute;
+  display: block;
+  box-sizing: border-box;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.book-spine {
+  inset: 0;
+  width: var(--spine-width);
+  height: 100%;
+  background: #141417;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transform: translateZ(calc(var(--cover-width) / 2));
+}
+
+.book-spine-art {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.book-spine-art img {
+  width: 240%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 40% center;
+  display: block;
+  transform: translateX(-28%);
+}
+
+.book-spine-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(6, 6, 8, 0.38) 0%,
+    rgba(6, 6, 8, 0.18) 50%,
+    rgba(6, 6, 8, 0.38) 100%
+  );
+}
+
+.book-spine-accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--accent);
+  z-index: 2;
+}
+
+.book-spine-title {
+  --spine-title-top: 12px;
+  --spine-title-bottom: 46px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--spine-title-top);
+  bottom: var(--spine-title-bottom);
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.book-spine-title span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  box-sizing: border-box;
+  width: calc(var(--spine-height) - var(--spine-title-top) - var(--spine-title-bottom));
+  height: var(--spine-width);
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: var(--spine-width);
+  text-transform: uppercase;
+  text-align: left;
+  color: #f6f3ec;
+  text-shadow:
+    0 0 4px rgba(0, 0, 0, 0.95),
+    0 1px 2px rgba(0, 0, 0, 1),
+    0 0 10px rgba(0, 0, 0, 0.7);
+  transform: translateX(var(--spine-width)) rotate(90deg);
+  transform-origin: top left;
+}
+
+.book-spine-score {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  z-index: 2;
+  transform: translateX(-50%);
+  min-width: 34px;
+  padding: 4px 5px;
+  border-radius: 4px;
+  background: rgba(8, 8, 10, 0.94);
+  border: 1px solid color-mix(in srgb, var(--accent) 70%, transparent);
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+
+/* Portada Switch: alto = spine-height, ancho = cover-width (105/172) */
+.book-cover {
+  top: 0;
+  left: 50%;
+  width: var(--cover-width);
+  height: var(--spine-height);
+  margin-left: calc(var(--cover-width) / -2);
+  background: #0a0a0c;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transform: rotateY(90deg) translateZ(calc(var(--spine-width) / 2));
+  transform-origin: center center;
+}
+
+.book-cover img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  /* evita que el replaced element ignore el box en contextos 3D */
+  flex: none;
+}
+
+.book-cover-fallback {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 12px;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+}
+
+.book-cover-score {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  min-width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: rgba(8, 8, 10, 0.88);
+  border: 1px solid color-mix(in srgb, var(--accent) 65%, transparent);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.book-pages {
+  top: 0;
+  left: 50%;
+  width: var(--cover-width);
+  height: var(--spine-height);
+  margin-left: calc(var(--cover-width) / -2);
+  background: linear-gradient(180deg, #cfcabb 0%, #a8a294 50%, #8c877c 100%);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  transform: rotateY(-90deg) translateZ(calc(var(--spine-width) / 2));
+  transform-origin: center center;
+}
+
+.book-top,
+.book-bottom {
+  left: 50%;
+  width: var(--spine-width);
+  height: var(--cover-width);
+  margin-left: calc(var(--spine-width) / -2);
+  background: linear-gradient(90deg, #2a2a30, #1a1a1e 40%, #121215);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.book-top {
+  top: 0;
+  transform: rotateX(90deg) translateZ(calc(var(--spine-height) / 2));
+  transform-origin: center center;
+}
+
+.book-bottom {
+  bottom: 0;
+  top: auto;
+  transform: rotateX(-90deg) translateZ(calc(var(--spine-height) / 2));
+  transform-origin: center center;
+}
+
+.preview-blurb {
+  position: absolute;
+  top: 14px;
+  bottom: 18px;
+  box-sizing: border-box;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity 0.3s var(--ease-out) 0.08s,
+    transform 0.35s var(--ease-out) 0.08s;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.preview-blurb.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.preview-blurb h3 {
+  margin: 0;
+  flex: 0 0 auto;
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.preview-blurb p {
+  margin: 8px 0 0;
+  flex: 1 1 auto;
+  min-height: 0;
+  color: var(--text-muted);
+  font-size: var(--font-size-small);
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.empty-state {
+  padding: 80px 20px;
+  color: var(--text-muted);
+  text-align: center;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: var(--font-size-small);
+}
+
+/* —— Detail —— */
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.detail-cover {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);

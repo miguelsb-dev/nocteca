@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" width="1400" height="720" fill="none">
+  <!--
+    Portada Nocteca — capas: libro + claqueta detrás, mando delante.
+    Línea horizonte → base del mando. Blanco + rojo acento.
+  -->
+  <defs>
+    <filter id="lift" x="-8%" y="-8%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <!-- Horizonte -->
+  <path d="M0 470 H520" stroke="#f4f1ea" stroke-width="7" stroke-linecap="round"/>
+
+  <g filter="url(#lift)">
+    <!-- ===== LIBRO (detrás, izq) ===== -->
+    <g stroke="#f4f1ea" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+      <!-- página izq (outline) -->
+      <path d="M430 250 L430 455 L545 470 L545 235 Z" fill="#0a0a0b"/>
+      <!-- página der ROJA -->
+      <path d="M545 235 L545 470 L690 450 L690 220 Z" fill="#e85a2a"/>
+      <!-- lomo / pliegue -->
+      <path d="M545 235 V470" fill="none"/>
+      <!-- líneas de texto (página izq) -->
+      <path d="M455 300 H520" opacity="0.85"/>
+      <path d="M455 330 H510" opacity="0.85"/>
+      <path d="M455 360 H500" opacity="0.85"/>
+      <path d="M455 390 H515" opacity="0.85"/>
+    </g>
+
+    <!-- ===== CLAQUETA (detrás, der) ===== -->
+    <g stroke="#f4f1ea" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+      <!-- cuerpo -->
+      <rect x="820" y="250" width="220" height="250" rx="4" fill="#0a0a0b"/>
+      <!-- franja roja -->
+      <rect x="820" y="340" width="220" height="36" fill="#e85a2a" stroke="none"/>
+      <!-- tapa abierta con rayas -->
+      <path d="M820 250 L860 145 H1080 L1040 250 Z" fill="#0a0a0b"/>
+      <!-- rayas diagonales de la tapa -->
+      <path d="M860 145 L885 250"/>
+      <path d="M910 145 L930 250"/>
+      <path d="M960 145 L975 250"/>
+      <path d="M1010 145 L1020 250"/>
+      <path d="M1055 145 L1060 250"/>
+      <!-- detalle cuerpo -->
+      <path d="M855 300 H1005" opacity="0.7"/>
+      <path d="M855 410 H980" opacity="0.7"/>
+    </g>
+
+    <!-- ===== MANDO (delante) ===== -->
+    <g stroke="#f4f1ea" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+      <!-- contorno DualSense-ish -->
+      <path
+        d="M520 470
+          C555 470 585 455 620 445
+          C670 430 720 420 770 420
+          C810 420 840 428 860 442
+          C872 452 890 452 902 442
+          C922 428 952 420 992 420
+          C1042 420 1092 432 1135 450
+          C1165 462 1195 470 1225 470
+          C1248 470 1260 490 1248 510
+          C1225 555 1175 590 1110 605
+          C1070 615 1030 612 1000 590
+          C980 575 955 575 940 595
+          C920 625 880 645 830 648
+          C775 650 735 625 715 585
+          C705 565 680 555 650 558
+          C610 562 575 585 555 620
+          C530 660 485 670 445 650
+          C405 630 388 585 405 545
+          C415 520 400 500 370 490
+          C335 478 310 460 302 435
+          C296 420 312 410 340 410
+          C385 410 455 435 520 470 Z"
+        fill="#0a0a0b"
+      />
+
+      <!-- cruceta blanca -->
+      <path d="M620 500 H700" stroke-width="10"/>
+      <path d="M660 460 V540" stroke-width="10"/>
+
+      <!-- 4 botones ROJOS -->
+      <circle cx="980" cy="475" r="14" fill="#e85a2a" stroke="none"/>
+      <circle cx="1015" cy="510" r="14" fill="#e85a2a" stroke="none"/>
+      <circle cx="980" cy="545" r="14" fill="#e85a2a" stroke="none"/>
+      <circle cx="945" cy="510" r="14" fill="#e85a2a" stroke="none"/>
+
+      <!-- sticks -->
+      <circle cx="730" cy="560" r="18" fill="none"/>
+      <circle cx="870" cy="560" r="18" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Continuación sutil de la línea a la derecha bajo el mando -->
+  <path d="M1225 470 H1400" stroke="#f4f1ea" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+</svg>

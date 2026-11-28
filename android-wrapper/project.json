@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "mode": "local",
+  "name": "Nocteca",
+  "packageName": "com.miguelsb.nocteca",
+  "versionName": "1.0.17",
+  "versionCode": 18,
+  "source": "../dist",
+  "entry": "index.html",
+  "icon": "icon-512.png",
+  "fullscreen": false,
+  "orientation": "auto",
+  "allowHttp": false,
+  "output": "output"
+}

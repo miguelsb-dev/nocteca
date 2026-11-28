@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nocteca icon preview</title>
+    <style>
+      :root { --accent: #e85a2a; }
+      body {
+        margin: 0; min-height: 100vh; display: grid; place-items: center;
+        background: #0a0a0c; color: #f2f0eb; font-family: system-ui, sans-serif;
+      }
+      .row { display: flex; gap: 48px; }
+      .cell { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+      .frame {
+        width: 160px; height: 160px;
+        border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+        display: grid; place-items: center;
+      }
+      svg { width: 112px; height: 112px; display: block; }
+      label { letter-spacing: 0.18em; text-transform: uppercase; font-size: 12px; }
+    </style>
+  </head>
+  <body>
+    <div class="row">
+      <div class="cell">
+        <div class="frame">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="8" y="20" width="48" height="28" rx="14"/>
+            <path d="M24 28.5V41.5M17.5 35H30.5"/>
+            <circle cx="42.5" cy="28.5" r="3.1" fill="var(--accent)" stroke="none"/>
+            <circle cx="48" cy="34" r="3.1" fill="var(--accent)" stroke="none"/>
+            <circle cx="37" cy="34" r="3.1" fill="var(--accent)" stroke="none"/>
+            <circle cx="42.5" cy="39.5" r="3.1" fill="var(--accent)" stroke="none"/>
+          </svg>
+        </div>
+        <label>Videojuegos</label>
+      </div>
+      <div class="cell">
+        <div class="frame">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M34 12L53 17L53 49L34 54Z" fill="var(--accent)" stroke="none"/>
+            <path d="M30 12L11 17L11 49L30 54Z"/>
+            <path d="M34 12L53 17L53 49L34 54Z"/>
+            <path d="M32 11V55"/>
+          </svg>
+        </div>
+        <label>Libros</label>
+      </div>
+      <div class="cell">
+        <div class="frame">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="13" y="26" width="38" height="28" rx="2.5"/>
+            <rect x="13" y="36.5" width="38" height="5.5" fill="var(--accent)" stroke="none"/>
+            <path d="M14.5 26L17.5 11L50.5 16L48.5 26"/>
+            <path d="M23 12.8L25.8 24.8M31.5 14L33.8 25.2M40 15.2L41.8 25.5M48 16.4L49.2 25.7" stroke-width="2.5"/>
+          </svg>
+        </div>
+        <label>Cine</label>
+      </div>
+    </div>
+  </body>
+</html>
